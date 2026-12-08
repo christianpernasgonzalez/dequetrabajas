@@ -1,0 +1,35 @@
+name: Algo suena raro en mi idioma · Something sounds off
+description: Una traducción, un chiste o una palabra que no suena natural · A translation, joke or word that doesn't sound right
+title: "[idioma] "
+labels: ["idioma"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por avisar! Nadie nativo ha revisado los idiomas: tu ayuda vale oro.
+        Thank you! No native speaker has checked the translations yet, so your help is gold.
+  - type: dropdown
+    id: idioma
+    attributes:
+      label: Idioma · Language
+      options:
+        - Castellano
+        - Galego
+        - Català
+        - Euskara
+        - Português
+        - English
+        - Italiano
+    validations:
+      required: true
+  - type: input
+    id: cargo
+    attributes:
+      label: Cargo · Job title
+      description: El cargo que estabas viendo · The job title you were looking at
+  - type: textarea
+    id: texto
+    attributes:
+      label: ¿Qué pone y cómo lo dirías tú? · What does it say, and how would you put it?
+    validations:
+      required: true
